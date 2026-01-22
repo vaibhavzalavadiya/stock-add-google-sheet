@@ -1,6 +1,7 @@
 import requests
 from datetime import datetime, timedelta
-from config import ACCESS_TOKEN
+import os
+ACCESS_TOKEN = os.getenv("ACCESS_TOKEN")
 
 def get_live_data(symbol):
     """Get live 1-minute candles for today"""
